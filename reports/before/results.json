@@ -1,0 +1,56 @@
+[
+  {
+    "check": "black",
+    "command": "black --check --diff src tests",
+    "returncode": 123,
+    "lines": 2770
+  },
+  {
+    "check": "flake8",
+    "command": "flake8 src --extend-ignore=CCR001",
+    "returncode": 1,
+    "lines": 56
+  },
+  {
+    "check": "complexity",
+    "command": "flake8 src --max-cognitive-complexity=7 --select=CCR001",
+    "returncode": 1,
+    "lines": 4
+  },
+  {
+    "check": "pyrefly",
+    "command": "pyrefly check",
+    "returncode": 1,
+    "lines": 210
+  },
+  {
+    "check": "vulture_src",
+    "command": "vulture src",
+    "returncode": 3,
+    "lines": 39
+  },
+  {
+    "check": "bandit_src",
+    "command": "bandit -r src",
+    "returncode": 1,
+    "lines": 173
+  },
+  {
+    "check": "pytest",
+    "command": "pytest -q",
+    "returncode": 2,
+    "lines": 105
+  },
+  {
+    "check": "vulture_tests",
+    "command": "vulture tests",
+    "returncode": 3,
+    "lines": 117
+  },
+  {
+    "check": "bandit_tests",
+    "command": "bandit -r tests",
+    "returncode": 1,
+    "lines": 1895
+  }
+]

@@ -1,0 +1,9 @@
+PASS register: first active_session = 0
+PASS initial balance = 0.0
+PASS deposit 12.5: balance = 12.5
+PASS withdraw 2.0: balance = 10.5
+PASS withdraw 11.0: NO_MONEY, balance unchanged at 10.5
+PASS logout
+PASS login: persisted balance = 10.5
+PASS final logout
+PASS all real Java server account operations

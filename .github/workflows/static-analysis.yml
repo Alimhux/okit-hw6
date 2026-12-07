@@ -1,0 +1,38 @@
+name: Static analysis and tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: requirements-ci.txt
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '23'
+      - name: Install project and analysis dependencies
+        run: python -m pip install -r requirements.txt -r requirements-ci.txt
+      - name: Black, flake8, complexity, pyrefly, vulture, bandit, pytest
+        run: python scripts/check_all.py
+      - name: Upload factual report and raw logs
+        uses: actions/upload-artifact@v7
+        with:
+          name: static-analysis-report
+          path: reports/after/
+          if-no-files-found: error
+          retention-days: 30

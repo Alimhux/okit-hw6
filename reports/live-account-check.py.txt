@@ -1,0 +1,102 @@
+"""Exercise real account operations without modifying the submitted project.
+
+Usage: python /tmp/hw6_live_account_check.py /absolute/path/to/Alimov_245_hw6
+Requires the project requirements and Java on PATH. Server data stays in /tmp.
+"""
+
+import shutil
+import socket
+import subprocess
+import sys
+import tempfile
+import time
+from pathlib import Path
+
+import requests
+
+project = Path(sys.argv[1]).resolve()
+sys.path.insert(0, str(project / "src"))
+
+from ru.hse.client.Client import Client
+from ru.hse.OperationException import OperationException
+from ru.hse.OperationResponse import OperationResponse
+
+with tempfile.TemporaryDirectory(prefix="hw6-independent-") as temporary:
+    server = Path(temporary) / "server"
+    shutil.copytree(
+        project / "server",
+        server,
+        ignore=shutil.ignore_patterns(
+            "*.log", "*.script", "*.properties", "*.lck", "*.tmp"
+        ),
+    )
+    with socket.socket() as reservation:
+        reservation.bind(("127.0.0.1", 0))
+        port = reservation.getsockname()[1]
+    java = shutil.which("java")
+    if java is None:
+        raise RuntimeError("Java must be installed")
+    with (Path(temporary) / "server.log").open("w+") as server_log:
+        process = subprocess.Popen(
+            [java, "-jar", "HomeTask04Java.jar", str(port)],
+            cwd=server,
+            stdin=subprocess.PIPE,
+            stdout=server_log,
+            stderr=subprocess.STDOUT,
+            text=True,
+        )
+        try:
+            url = f"http://127.0.0.1:{port}"
+            for _ in range(200):
+                if process.poll() is not None:
+                    server_log.seek(0)
+                    raise RuntimeError("Server exited:\n" + server_log.read())
+                try:
+                    response = requests.post(
+                        url + "/account/balance",
+                        json={"login": "readiness_probe", "session": 0},
+                        timeout=0.2,
+                    )
+                    if response.status_code == 200:
+                        break
+                except requests.RequestException:
+                    pass
+                time.sleep(0.1)
+            else:
+                raise RuntimeError("Server startup timeout")
+            client = Client(url)
+            account = client.register("independent", "secret")
+            assert account is not None
+            assert account.active_session == 0
+            print("PASS register: first active_session = 0", flush=True)
+            assert client.get_balance(account) == 0.0
+            print("PASS initial balance = 0.0", flush=True)
+            assert client.deposit(account, 12.5) == 12.5
+            print("PASS deposit 12.5: balance = 12.5", flush=True)
+            assert client.withdraw(account, 2.0) == 10.5
+            assert client.get_balance(account) == 10.5
+            print("PASS withdraw 2.0: balance = 10.5", flush=True)
+            try:
+                client.withdraw(account, 11.0)
+            except OperationException as error:
+                assert error.response.code == OperationResponse.NO_MONEY
+                assert error.response.body == 10.5
+            else:
+                raise AssertionError("NO_MONEY expected")
+            assert client.get_balance(account) == 10.5
+            print("PASS withdraw 11.0: NO_MONEY, balance unchanged at 10.5", flush=True)
+            assert client.logout(account)
+            print("PASS logout", flush=True)
+            account = client.login("independent", "secret")
+            assert account is not None
+            assert client.get_balance(account) == 10.5
+            print("PASS login: persisted balance = 10.5", flush=True)
+            assert client.logout(account)
+            print("PASS final logout", flush=True)
+            print("PASS all real Java server account operations", flush=True)
+        finally:
+            try:
+                process.communicate(input="stop\n", timeout=5)
+            except subprocess.TimeoutExpired:
+                process.kill()
+                process.wait()

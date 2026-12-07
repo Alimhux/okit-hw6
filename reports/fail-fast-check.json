@@ -1,0 +1,11 @@
+{
+  "test": "Malformed temporary source must stop at black",
+  "returncode": 123,
+  "results": [
+    {
+      "check": "01_black",
+      "returncode": 123
+    }
+  ],
+  "later_steps_started": false
+}

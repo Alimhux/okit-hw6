@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.idea/
+.DS_Store
+server/*.log
+server/*.script
+server/*.properties
+server/*.lck
+server/*.tmp/
+reports/after/
+reports/publication.json

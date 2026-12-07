@@ -1,0 +1,2005 @@
+{
+  "vulture": [
+    "tests/ru/hse/client/TestServerlessAccountManagerAuth.py:125: unused attribute 'side_effect' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountManagerAuth.py:166: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountManagerAuth.py:169: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountManagerAuth.py:195: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountManagerAuth.py:198: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountManagerAuth.py:234: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountManagerAuth.py:237: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountManagerAuth.py:24: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountManagerAuth.py:419: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountManagerAuth.py:422: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountManagerAuth.py:47: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountManagerAuth.py:91: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountModuleData.py:139: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountModuleData.py:175: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountModuleData.py:176: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountModuleData.py:218: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountModuleData.py:267: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountModuleData.py:310: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountModuleData.py:42: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessAccountModuleData.py:87: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:110: unused attribute 'side_effect' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:141: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:144: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:200: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:203: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:231: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:234: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:24: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:262: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:265: unused attribute 'side_effect' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:55: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:80: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:83: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:86: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:102: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:138: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:141: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:165: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:168: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:171: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:197: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:200: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:203: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:238: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:241: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:244: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:247: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:24: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:250: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:27: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:290: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:293: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:328: unused attribute 'side_effect' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:332: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:333: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:336: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:367: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:370: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:403: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:406: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:409: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:436: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:439: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:442: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:445: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:471: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:474: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:477: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:510: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:513: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:516: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:519: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:51: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:522: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:54: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:561: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:564: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:57: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:602: unused attribute 'side_effect' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:606: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:609: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:610: unused attribute 'return_value' (60% confidence)",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py:99: unused attribute 'return_value' (60% confidence)",
+    "tests/test_client_regressions.py:111: unused attribute 'return_value' (60% confidence)",
+    "tests/test_client_regressions.py:17: unused attribute 'return_value' (60% confidence)",
+    "tests/test_client_regressions.py:20: unused attribute 'return_value' (60% confidence)",
+    "tests/test_client_regressions.py:35: unused attribute 'return_value' (60% confidence)",
+    "tests/test_client_regressions.py:84: unused attribute 'return_value' (60% confidence)",
+    "tests/test_client_regressions.py:98: unused attribute 'return_value' (60% confidence)",
+    "tests/test_response_regressions.py:86: unused attribute 'return_value' (60% confidence)",
+    "tests/test_response_regressions.py:99: unused attribute 'return_value' (60% confidence)"
+  ],
+  "bandit": [
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 6,
+      "rule": "B404",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Consider possible security implications associated with the subprocess module.",
+      "code": "5 from pathlib import Path\n6 from subprocess import PIPE, STDOUT, Popen, TimeoutExpired\n7 from tempfile import TemporaryFile\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 74,
+      "rule": "B603",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "subprocess call - check for execution of untrusted input.",
+      "code": "73     with TemporaryFile(mode=\"w+\", encoding=\"utf-8\") as server_log:\n74         with Popen(\n75             [java, \"-jar\", str(jar_path), str(port)],\n76             cwd=server_dir,\n77             stdin=PIPE,\n78             stdout=server_log,\n79             stderr=STDOUT,\n80             text=True,\n81         ) as process:\n82             try:\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 100,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "99 \n100         assert account is not None\n101         # Zero is a valid first session returned by the supplied Java server.\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 102,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "101         # Zero is a valid first session returned by the supplied Java server.\n102         assert account.active_session is not None\n103         assert client.logout(account)\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 103,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "102         assert account.active_session is not None\n103         assert client.logout(account)\n104 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 109,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "108         account = client.register(login, \"somePassword\")\n109         assert account is not None\n110         assert client.logout(account)\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 110,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "109         assert account is not None\n110         assert client.logout(account)\n111 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 114,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "113 \n114         assert account is not None\n115         assert account.active_session is not None\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 115,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "114         assert account is not None\n115         assert account.active_session is not None\n116         assert client.logout(account)\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerClientSystem.py",
+      "line": 116,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "115         assert account.active_session is not None\n116         assert client.logout(account)\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 20,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "19         correct_login = \"user\"\n20         correct_password = \"somePassword\"\n21         correct_session = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 35,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "34         # assert\n35         assert account is not None, \"Account is null after succeed login\"\n36         assert account.active_session == correct_session, \"Account session is incorrect\"\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 36,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "35         assert account is not None, \"Account is null after succeed login\"\n36         assert account.active_session == correct_session, \"Account session is incorrect\"\n37         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 37,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "36         assert account.active_session == correct_session, \"Account session is incorrect\"\n37         assert (\n38             len(account_manager.get_exceptions()) == 0\n39         ), \"Exceptions should be empty after successful login\"\n40 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 44,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'wrongPassword'",
+      "code": "43         correct_login = \"user\"\n44         incorrect_password = \"wrongPassword\"  # Исправлено: должно отличаться от корректного пароля в коде Java (в оригинале оба были somePassword)\n45 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 64,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "63         # assert\n64         assert (\n65             account is None\n66         ), \"Account is not null after login with invalid credentials\"\n67         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 67,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "66         ), \"Account is not null after login with invalid credentials\"\n67         assert (\n68             len(exceptions) == 1\n69         ), \"AccountManager contains 0 or >1 exceptions after incorrect credentials login\"\n70 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 73,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "72             response = exc.response\n73             assert (\n74                 response.code == OperationResponse.NO_USER_INCORRECT_PASSWORD\n75             ), \"Response code is not INCORRECT CREDENTIALS after incorrect credentials call for login\"\n76             assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 76,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "75             ), \"Response code is not INCORRECT CREDENTIALS after incorrect credentials call for login\"\n76             assert (\n77                 response.body is None\n78             ), \"Response body is not null after incorrect credentials call of login\"\n79         else:\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 87,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "86         correct_login = \"user\"\n87         incorrect_password = \"somePassword\"\n88         correct_session = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 104,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "103         # Asserts\n104         assert (\n105             account is None\n106         ), \"Account не должен быть создан при уже существующей авторизации\"\n107         assert len(exceptions) == 1, \"Количество ошибок должно быть ровно 1\"\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 107,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "106         ), \"Account не должен быть создан при уже существующей авторизации\"\n107         assert len(exceptions) == 1, \"Количество ошибок должно быть ровно 1\"\n108         assert isinstance(\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 108,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "107         assert len(exceptions) == 1, \"Количество ошибок должно быть ровно 1\"\n108         assert isinstance(\n109             exc, OperationException\n110         ), \"Исключение должно быть типа OperationException\"\n111         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 111,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "110         ), \"Исключение должно быть типа OperationException\"\n111         assert (\n112             exc.response.body == correct_session\n113         ), f\"Session_id в ответе отличается от {correct_session}\"\n114         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 114,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "113         ), f\"Session_id в ответе отличается от {correct_session}\"\n114         assert (\n115             exc.response.code == OperationResponse.ALREADY_LOGGED\n116         ), \"Неверный код ошибки ALREADY_LOGGED\"\n117 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 121,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "120         correct_login = \"user\"\n121         incorrect_password = \"somePassword\"\n122         correct_session = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 142,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "141         # Asserts аналогичны предыдущему тесту с поправкой на локальный кеш:\n142         assert (\n143             account is None\n144         ), \"Account is not null after already logged state from local cache for login\"\n145         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 145,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "144         ), \"Account is not null after already logged state from local cache for login\"\n145         assert (\n146             len(exceptions) == 1\n147         ), \"AccountManager contains 0 or >1 errors after already logged state from local cache for login\"\n148         assert isinstance(\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 148,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "147         ), \"AccountManager contains 0 or >1 errors after already logged state from local cache for login\"\n148         assert isinstance(\n149             exc, OperationException\n150         ), \"Response is null after already logged state from local cache for login\"\n151         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 151,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "150         ), \"Response is null after already logged state from local cache for login\"\n151         assert (\n152             exc.response.body == correct_session\n153         ), \"Response body is equal to already logged session after already logged state from local cache for login\"\n154         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 154,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "153         ), \"Response body is equal to already logged session after already logged state from local cache for login\"\n154         assert (\n155             exc.response.code == OperationResponse.ALREADY_LOGGED\n156         ), \"Response code is not ALREADY LOGGED after already logged state from local cache for login\"\n157 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 162,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "161         correct_login = \"user\"\n162         correct_password = \"somePassword\"\n163         correct_session = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 181,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "180         # assert\n181         assert (\n182             logout_result is True\n183         ), \"False returned after succeed call of logout on correct state and credentials\"\n184         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 184,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "183         ), \"False returned after succeed call of logout on correct state and credentials\"\n184         assert (\n185             len(account_manager.get_exceptions()) == 0\n186         ), \"Exceptions happens during succeed call of logout on correct state and credentials\"\n187 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 191,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "190         correct_login = \"user\"\n191         correct_password = \"somePassword\"\n192         correct_session = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 211,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "210         # assert\n211         assert (\n212             logout_result is False\n213         ), \"Logout result is true for not_logged code from remote server during logout\"\n214         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 214,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "213         ), \"Logout result is true for not_logged code from remote server during logout\"\n214         assert (\n215             len(account_manager.get_exceptions()) == 1\n216         ), \"There are 0 or >1 exceptions for not_logged code from remote server during logout\"\n217         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 217,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "216         ), \"There are 0 or >1 exceptions for not_logged code from remote server during logout\"\n217         assert (\n218             exc.response is not None\n219         ), \"Response is null for not_logged code from remote server during logout\"\n220         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 220,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "219         ), \"Response is null for not_logged code from remote server during logout\"\n220         assert (\n221             exc.response.body is None\n222         ), \"Response body is null for NOT LOGGED not_logged code from remote server during logout\"\n223         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 223,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "222         ), \"Response body is null for NOT LOGGED not_logged code from remote server during logout\"\n223         assert (\n224             exc.response.code == OperationResponse.NOT_LOGGED\n225         ), \"Response code is not NOT LOGGED not_logged code from remote server during logout\"\n226 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 230,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "229         correct_login = \"user\"\n230         correct_password = \"somePassword\"\n231         correct_session = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 251,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "250         # assert\n251         assert (\n252             logout_result is False\n253         ), \"Logout result is true for logout call with no account in cache\"\n254         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 254,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "253         ), \"Logout result is true for logout call with no account in cache\"\n254         assert (\n255             len(account_manager.get_exceptions()) == 1\n256         ), \"There are 0 or >1 exceptions for logout call with no account in cache\"\n257         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 257,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "256         ), \"There are 0 or >1 exceptions for logout call with no account in cache\"\n257         assert (\n258             exc.response is not None\n259         ), \"Response is null for logout call with no account in cache\"\n260         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 260,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "259         ), \"Response is null for logout call with no account in cache\"\n260         assert (\n261             exc.response.body is None\n262         ), \"Response body is not null for logout call with no account in cache\"\n263         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 263,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "262         ), \"Response body is not null for logout call with no account in cache\"\n263         assert (\n264             exc.response.code == OperationResponse.NOT_LOGGED\n265         ), \"Response code is not NOT LOGGED for logout call with no account in cache\"\n266 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 276,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "275         exc = excinfo.value\n276         assert (\n277             exc is not None\n278         ), \"Exception is null after account manager init with first null argument\"\n279         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 279,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "278         ), \"Exception is null after account manager init with first null argument\"\n279         assert (\n280             exc.response is not None\n281         ), \"Exception response is null after account manager init with first null argument\"\n282         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 282,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "281         ), \"Exception response is null after account manager init with first null argument\"\n282         assert (\n283             exc.response.code == OperationResponse.NULL_ARGUMENT\n284         ), \"Exception response code is not NULL ARGUMENT after account manager init with first null argument\"\n285         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 285,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "284         ), \"Exception response code is not NULL ARGUMENT after account manager init with first null argument\"\n285         assert (\n286             exc.response.body is None\n287         ), \"Exception response body is not null after account manager init with first null argument\"\n288 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 296,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "295         exc = excinfo.value\n296         assert (\n297             exc is not None\n298         ), \"Exception is null after account manager init with second null argument\"\n299         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 299,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "298         ), \"Exception is null after account manager init with second null argument\"\n299         assert (\n300             exc.response is not None\n301         ), \"Exception response is null after account manager init with second null argument\"\n302         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 302,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "301         ), \"Exception response is null after account manager init with second null argument\"\n302         assert (\n303             exc.response.code == OperationResponse.NULL_ARGUMENT\n304         ), \"Exception response code is not NULL ARGUMENT after account manager init with second null argument\"\n305         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 305,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "304         ), \"Exception response code is not NULL ARGUMENT after account manager init with second null argument\"\n305         assert (\n306             exc.response.body is None\n307         ), \"Exception response body is not null after account manager init with second null argument\"\n308 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 316,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "315         exc = excinfo.value\n316         assert (\n317             exc is not None\n318         ), \"Exception is null after account manager init with both null arguments\"\n319         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 319,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "318         ), \"Exception is null after account manager init with both null arguments\"\n319         assert (\n320             exc.response is not None\n321         ), \"Exception response is null after account manager init with both null arguments\"\n322         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 322,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "321         ), \"Exception response is null after account manager init with both null arguments\"\n322         assert (\n323             exc.response.code == OperationResponse.NULL_ARGUMENT\n324         ), \"Exception response code is not NULL ARGUMENT after account manager init with both null arguments\"\n325         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 325,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "324         ), \"Exception response code is not NULL ARGUMENT after account manager init with both null arguments\"\n325         assert (\n326             exc.response.body is None\n327         ), \"Exception response body is not null after account manager init with both null arguments\"\n328 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 342,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "341         # Assert\n342         assert (\n343             account is None\n344         ), \"Account is not null after login call with first null argument\"\n345         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 345,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "344         ), \"Account is not null after login call with first null argument\"\n345         assert (\n346             len(exceptions) == 1\n347         ), \"There are 0 or >1 exceptions after login call with first null argument\"\n348         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 348,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "347         ), \"There are 0 or >1 exceptions after login call with first null argument\"\n348         assert (\n349             exc.response is not None\n350         ), \"Exception response is null after login call with first null argument\"\n351         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 351,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "350         ), \"Exception response is null after login call with first null argument\"\n351         assert (\n352             exc.response.code == OperationResponse.NULL_ARGUMENT\n353         ), \"Exception response code is not NULL ARGUMENT after login call with first null argument\"\n354         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 354,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "353         ), \"Exception response code is not NULL ARGUMENT after login call with first null argument\"\n354         assert (\n355             exc.response.body is None\n356         ), \"Exception response body is not null after login call with first null argument\"\n357 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 368,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "367         # assert\n368         assert (\n369             account is None\n370         ), \"Account is not null after login call with second null argument\"\n371         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 371,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "370         ), \"Account is not null after login call with second null argument\"\n371         assert (\n372             len(exceptions) == 1\n373         ), \"There are 0 or >1 exceptions after login call with second null argument\"\n374         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 374,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "373         ), \"There are 0 or >1 exceptions after login call with second null argument\"\n374         assert (\n375             exc.response is not None\n376         ), \"Exception response is null after login call with second null argument\"\n377         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 377,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "376         ), \"Exception response is null after login call with second null argument\"\n377         assert (\n378             exc.response.code == OperationResponse.NULL_ARGUMENT\n379         ), \"Exception response code is not NULL ARGUMENT after login call with second null argument\"\n380         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 380,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "379         ), \"Exception response code is not NULL ARGUMENT after login call with second null argument\"\n380         assert (\n381             exc.response.body is None\n382         ), \"Exception response body is not null after login call with second null argument\"\n383 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 394,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "393         # assert\n394         assert (\n395             not logout_result\n396         ), \"Logout result is true after logout call with null argument\"\n397         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 397,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "396         ), \"Logout result is true after logout call with null argument\"\n397         assert (\n398             len(exceptions) == 1\n399         ), \"There are 0 or >1 exceptions after logout call with null argument\"\n400         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 400,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "399         ), \"There are 0 or >1 exceptions after logout call with null argument\"\n400         assert (\n401             exc.response is not None\n402         ), \"Exception response is null after logout call with null argument\"\n403         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 403,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "402         ), \"Exception response is null after logout call with null argument\"\n403         assert (\n404             exc.response.code == OperationResponse.NULL_ARGUMENT\n405         ), \"Exception response code is not NULL ARGUMENT after logout call with null argument\"\n406         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 406,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "405         ), \"Exception response code is not NULL ARGUMENT after logout call with null argument\"\n406         assert (\n407             exc.response.body is None\n408         ), \"Exception response body is not null after logout call with null argument\"\n409 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 413,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "412         correct_login = \"user\"\n413         correct_password = \"somePassword\"\n414         correct_session = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 437,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "436         # assert\n437         assert (\n438             not logout_result\n439         ), \"logout result is true for logout call with server answer INCORRECT SESSION\"\n440         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 440,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "439         ), \"logout result is true for logout call with server answer INCORRECT SESSION\"\n440         assert (\n441             len(exceptions) == 1\n442         ), \"There are 0 or >1 exceptions for logout call with server answer INCORRECT SESSION\"\n443         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 443,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "442         ), \"There are 0 or >1 exceptions for logout call with server answer INCORRECT SESSION\"\n443         assert (\n444             exc.response is not None\n445         ), \"Exception response is null for logout call with server answer INCORRECT SESSION\"\n446         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 446,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "445         ), \"Exception response is null for logout call with server answer INCORRECT SESSION\"\n446         assert (\n447             exc.response.code == OperationResponse.INCORRECT_SESSION\n448         ), \"Exception response code is not INCORRECT SESSION for logout call with server answer INCORRECT SESSION\"\n449         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+      "line": 449,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "448         ), \"Exception response code is not INCORRECT SESSION for logout call with server answer INCORRECT SESSION\"\n449         assert (\n450             exc.response.body is None\n451         ), \"Exception response body is not null for logout call with server answer INCORRECT SESSION\"\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 27,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "26         # assert\n27         assert (\n28             response is not None\n29         ), \"Deposit function return is null for connection error\"\n30         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 30,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "29         ), \"Deposit function return is null for connection error\"\n30         assert (\n31             response.code == OperationResponse.CONNECTION_ERROR\n32         ), \"Error code incorrect during deposit\"\n33         assert response.body is None, \"Body should be null for connection error\"\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 33,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "32         ), \"Error code incorrect during deposit\"\n33         assert response.body is None, \"Body should be null for connection error\"\n34 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 57,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "56         # assert\n57         assert response is not None, \"Response is null for correct deposit\"\n58         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 58,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "57         assert response is not None, \"Response is null for correct deposit\"\n58         assert (\n59             response.code == OperationResponse.SUCCEED\n60         ), \"Response code is not succeed for correct deposit\"\n61         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 61,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "60         ), \"Response code is not succeed for correct deposit\"\n61         assert (\n62             response.body is not None\n63         ), \"Response data field is null for correct deposit\"\n64         assert isinstance(\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 64,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "63         ), \"Response data field is null for correct deposit\"\n64         assert isinstance(\n65             response.body, float\n66         ), \"Response data field value has incorrect type for correct deposit\"\n67         assert math.isclose(\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 67,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "66         ), \"Response data field value has incorrect type for correct deposit\"\n67         assert math.isclose(\n68             response.body, delta_correct, rel_tol=1e-3\n69         ), \"Returned balance after correct deposit is not equal to value added by deposit\"\n70 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 99,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "98         code_message = OperationResponse.code_to_error_message(exception_code)\n99         assert (\n100             response is not None\n101         ), f\"Response is null on deposit with system code({code_message})\"\n102         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 102,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "101         ), f\"Response is null on deposit with system code({code_message})\"\n102         assert (\n103             response.code == exception_code\n104         ), f\"Response return value is not expected system code for incorrect deposit ({code_message})\"\n105         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 105,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "104         ), f\"Response return value is not expected system code for incorrect deposit ({code_message})\"\n105         assert (\n106             response.body is None\n107         ), f\"Reponse data field is not null for server code where it needs to be so({code_message})\"\n108 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 121,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "120         # assert\n121         assert (\n122             response is not None\n123         ), \"Response is not null for withdraw on not connected account\"\n124         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 124,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "123         ), \"Response is not null for withdraw on not connected account\"\n124         assert (\n125             response.code == OperationResponse.CONNECTION_ERROR\n126         ), \"Response code is not connection error for not connected account and withdraw call\"\n127         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 127,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "126         ), \"Response code is not connection error for not connected account and withdraw call\"\n127         assert (\n128             response.body is None\n129         ), \"Response code is not null for withdraw on not connected account\"\n130 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 152,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "151         # Assert\n152         assert response is not None, \"Response is null for too-much call on withdraw\"\n153         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 153,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "152         assert response is not None, \"Response is null for too-much call on withdraw\"\n153         assert (\n154             response.code == OperationResponse.NO_MONEY\n155         ), \"Response code is not NO_MONEY for too-much withdraw call\"\n156         assert math.isclose(\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 156,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "155         ), \"Response code is not NO_MONEY for too-much withdraw call\"\n156         assert math.isclose(\n157             response.body, init_balance, rel_tol=1e-3\n158         ), \"Response data is not a start balance for NO_MONEY on too-much withdraw\"\n159 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 188,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "187         # assert\n188         assert response is not None, \"Response is null for correct withdraw\"\n189         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 189,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "188         assert response is not None, \"Response is null for correct withdraw\"\n189         assert (\n190             response.code == OperationResponse.SUCCEED\n191         ), \"Response code is not Succeed for correct withdraw\"\n192         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 192,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "191         ), \"Response code is not Succeed for correct withdraw\"\n192         assert (\n193             response.body is not None\n194         ), \"Response data is null when it needs to be not-null for correct withdraw\"\n195         assert isinstance(\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 195,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "194         ), \"Response data is null when it needs to be not-null for correct withdraw\"\n195         assert isinstance(\n196             response.body, float\n197         ), \"Response data type is not Double as expected for correct withdraw\"\n198         assert math.isclose(\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 198,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "197         ), \"Response data type is not Double as expected for correct withdraw\"\n198         assert math.isclose(\n199             response.body, delta_correct_deposit - delta_correct_withdraw, rel_tol=1e-3\n200         ), \"Withdraw result is not equal to deposit-withdraw for correct withdraw\"\n201 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 229,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "228         # assert\n229         assert (\n230             response is not None\n231         ), f\"Response is null for withdraw with server code ({OperationResponse.code_to_error_message(exception_code)})\"\n232         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 232,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "231         ), f\"Response is null for withdraw with server code ({OperationResponse.code_to_error_message(exception_code)})\"\n232         assert (\n233             response.code == exception_code\n234         ), f\"Response code is not equal to server code for withdraw with server code ({OperationResponse.code_to_error_message(exception_code)})\"\n235         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 235,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "234         ), f\"Response code is not equal to server code for withdraw with server code ({OperationResponse.code_to_error_message(exception_code)})\"\n235         assert (\n236             response.body is None\n237         ), f\"Withdraw result body not null for server code {OperationResponse.code_to_error_message(exception_code)}\"\n238 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 250,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "249         # assert\n250         assert (\n251             response is not None\n252         ), \"Response is null for getBalance on not connected account\"\n253         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 253,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "252         ), \"Response is null for getBalance on not connected account\"\n253         assert (\n254             response.code == OperationResponse.CONNECTION_ERROR\n255         ), f\"Expected CONNECTION_ERROR but got Connection error in getBalance test\"\n256         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 256,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "255         ), f\"Expected CONNECTION_ERROR but got Connection error in getBalance test\"\n256         assert (\n257             response.body is None\n258         ), \"Response data body should be None when no dataSource initialized\"\n259 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 279,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "278 \n279         assert response is not None, \"Response is null for correct getBalance\"\n280         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 280,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "279         assert response is not None, \"Response is null for correct getBalance\"\n280         assert (\n281             response.code == OperationResponse.SUCCEED\n282         ), \"Response code is not succeed for correct getBalance\"\n283         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 283,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "282         ), \"Response code is not succeed for correct getBalance\"\n283         assert (\n284             response.body is not None\n285         ), \"Response data is null where it needs to be not null for correct getBalance\"\n286         assert isinstance(\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 286,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "285         ), \"Response data is null where it needs to be not null for correct getBalance\"\n286         assert isinstance(\n287             response.body, float\n288         ), \"Response data have incorrect type for correct getBalance\"\n289         assert math.isclose(\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 289,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "288         ), \"Response data have incorrect type for correct getBalance\"\n289         assert math.isclose(\n290             response.body, init_balance, rel_tol=1e-3\n291         ), \"Response data is not equal to balance according to correct getBalance\"\n292 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 321,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "320         # assert\n321         assert (\n322             response is not None\n323         ), f\"Response is null for getBalance with server code {OperationResponse.code_to_error_message(exception_code)}\"\n324         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 324,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "323         ), f\"Response is null for getBalance with server code {OperationResponse.code_to_error_message(exception_code)}\"\n324         assert (\n325             response.code == exception_code\n326         ), f\"Response code is not equal to server code for getBalance with server code ({OperationResponse.code_to_error_message(exception_code)})\"\n327         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 327,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "326         ), f\"Response code is not equal to server code for getBalance with server code ({OperationResponse.code_to_error_message(exception_code)})\"\n327         assert (\n328             response.body is None\n329         ), f\"Response data is not null for getBalance with server code ({OperationResponse.code_to_error_message(exception_code)})\"\n330 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessAccountModuleData.py",
+      "line": 339,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "338         # assert\n339         assert (\n340             correct_login == account.get_login()\n341         ), \"account login is not equal to passed throw constructor\"\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 20,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "19         correct_login = \"someLogin\"\n20         correct_password = \"somePassword\"\n21         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 35,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "34         # assert\n35         assert account is not None, \"Account is null after succeed login\"\n36         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 36,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "35         assert account is not None, \"Account is null after succeed login\"\n36         assert (\n37             account.active_session == session_id\n38         ), \"Active session incorrect after correct login\"\n39 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 51,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "50         correct_login = \"someLogin\"\n51         correct_password = \"somePassword\"\n52         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 69,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "68         # assert\n69         assert (\n70             excinfo.value.response.code == exception_code\n71         ), \"Exception code is not relevant to server answer\"\n72 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 76,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "75         correct_login = \"someLogin\"\n76         correct_password = \"somePassword\"\n77         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 99,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "98         # assert\n99         assert (\n100             a is not None\n101         ), \"Login - logout - login sequence needs to be succeed but it is not\"\n102 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 106,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "105         correct_login = \"someLogin\"\n106         correct_password = \"somePassword\"\n107         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 129,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "128         exc = excinfo.value\n129         assert (\n130             exc.response.code == OperationResponse.ALREADY_LOGGED\n131         ), \"Logout failed after succeed local login\"\n132 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 137,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "136         correct_login = \"someLogin\"\n137         correct_password = \"somePassword\"\n138         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 159,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "158         # assert\n159         assert (\n160             exc is not None\n161         ), \"server returned not logged logout is not resulted by non-empty exeption\"\n162         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 162,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "161         ), \"server returned not logged logout is not resulted by non-empty exeption\"\n162         assert (\n163             exc.response is not None\n164         ), \"server returned not logged logout causes null response\"\n165         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 165,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "164         ), \"server returned not logged logout causes null response\"\n165         assert (\n166             exc.response.code == OperationResponse.NOT_LOGGED\n167         ), \"server returned not logged logout causes non NOT LOGGER return code\"\n168 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 172,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "171         correct_login = \"someLogin\"\n172         correct_password = \"somePassword\"\n173         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 185,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "184         exc = exc_info.value\n185         assert (\n186             exc is not None\n187         ), \"not logged logout is not resulted by non-empty exeption\"\n188         assert exc.response is not None, \"not logged logout causes null response\"\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 188,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "187         ), \"not logged logout is not resulted by non-empty exeption\"\n188         assert exc.response is not None, \"not logged logout causes null response\"\n189         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 189,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "188         assert exc.response is not None, \"not logged logout causes null response\"\n189         assert (\n190             exc.response.code == OperationResponse.NOT_LOGGED\n191         ), \"not logged logout causes non NOT LOGGER return code\"\n192 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 196,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "195         correct_login = \"someLogin\"\n196         correct_password = \"somePassword\"\n197         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 215,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "214         # assert\n215         assert result is True, \"Logout not succeed but it tends to be so\"\n216 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 227,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "226         correct_login = \"someLogin\"\n227         correct_password = \"somePassword\"\n228         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 248,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "247         exc = exc_info.value\n248         assert (\n249             exc.response is not None\n250         ), \"Exception responce object is null after incorrect login\"\n251         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 251,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "250         ), \"Exception responce object is null after incorrect login\"\n251         assert (\n252             exc.response.code == exception_code\n253         ), \"Exception code is not relevant to server answer\"\n254 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 258,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "257         correct_login = \"someLogin\"\n258         correct_password = \"somePassword\"\n259         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 282,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "281         # assert\n282         assert (\n283             exc is not None\n284         ), \"second attempt logout is not resulted by non-empty exeption\"\n285         assert exc.response is not None, \"second attempt logout causes null response\"\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 285,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "284         ), \"second attempt logout is not resulted by non-empty exeption\"\n285         assert exc.response is not None, \"second attempt logout causes null response\"\n286         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+      "line": 286,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "285         assert exc.response is not None, \"second attempt logout causes null response\"\n286         assert (\n287             exc.response.code == OperationResponse.NOT_LOGGED\n288         ), \"second attempt logout causes non NOT LOGGER return code\"\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 19,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "18         correct_login = \"someLogin\"\n19         correct_password = \"somePassword\"\n20         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 41,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "40         # assert (сохраняем оригинальный текст)\n41         assert start_balance == ret_balance, \"Start balance not equal to expected one\"\n42 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 46,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "45         correct_login = \"someLogin\"\n46         correct_password = \"somePassword\"\n47         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 76,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "75         # assert (сохраняем оригинальный текст)\n76         assert (\n77             exc.response is not None\n78         ), \"Exception responce is null during incorrect getBalance\"\n79         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 79,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "78         ), \"Exception responce is null during incorrect getBalance\"\n79         assert (\n80             exc.response.code == OperationResponse.NOT_LOGGED\n81         ), \"Exception code is not relevant to server answer during incorrect getBalance\"\n82 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 94,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "93         correct_login = \"someLogin\"\n94         correct_password = \"somePassword\"\n95         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 123,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "122         )  # сохраняем оригинальное имя метода codeToErrorMessage как есть\n123         assert (\n124             exc.response is not None\n125         ), f\"Exception responce is null during exceptio({error_message}) on getBalance\"\n126         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 126,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "125         ), f\"Exception responce is null during exceptio({error_message}) on getBalance\"\n126         assert (\n127             exc.response.code == exception_code\n128         ), f\"Exception code is not relevant to server answer during exceptio({error_message}) on getBalance\"\n129 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 133,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "132         correct_login = \"someLogin\"\n133         correct_password = \"somePassword\"\n134         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 153,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "152         # assert\n153         assert (\n154             ret_balance == delta_correct_deposit\n155         ), \"returned balance after correct deposit not equal to expected one\"\n156 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 160,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "159         correct_login = \"someLogin\"\n160         correct_password = \"somePassword\"\n161         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 184,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "183         # assert\n184         assert (\n185             ret_balance == delta_correct_deposit\n186         ), \"getBalance after correct deposit not equal to expected one\"\n187 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 191,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "190         correct_login = \"someLogin\"\n191         correct_password = \"somePassword\"\n192         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 222,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "221         # assert\n222         assert (\n223             exc.response is not None\n224         ), \"Exception responce is null for exception on incorrect deposit\"\n225         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 225,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "224         ), \"Exception responce is null for exception on incorrect deposit\"\n225         assert (\n226             exc.response.code == OperationResponse.NOT_LOGGED\n227         ), \"Exception code is not relevant to server answer for exception on incorrect deposit\"\n228 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 232,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "231         correct_login = \"someLogin\"\n232         correct_password = \"somePassword\"\n233         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 270,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "269         # assert\n270         assert (\n271             start_balance == balance_after\n272         ), \"After not logged deposit balance was changed\"\n273 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 285,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "284         correct_login = \"someLogin\"\n285         correct_password = \"somePassword\"\n286         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 307,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "306         # assert\n307         assert (\n308             exception_code == exc.response.code\n309         ), \"Exception code is not relevant to server answer\"\n310 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 322,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "321         correct_login = \"someLogin\"\n322         correct_password = \"somePassword\"\n323         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 354,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "353         # assert\n354         assert (\n355             start_balance == balance_after_deposit\n356         ), \"After unsucceed not logged deposit balance was changed\"\n357 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 361,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "360         correct_login = \"someLogin\"\n361         correct_password = \"somePassword\"\n362         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 384,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "383         # assert\n384         assert (\n385             exception.response is not None\n386         ), \"Response is null for no-money call of withdraw\"\n387         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 387,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "386         ), \"Response is null for no-money call of withdraw\"\n387         assert (\n388             exception.response.code == OperationResponse.NO_MONEY\n389         ), \"Return code is not NO MONEY for no-money call of withdraw\"\n390         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 390,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "389         ), \"Return code is not NO MONEY for no-money call of withdraw\"\n390         assert (\n391             exception.response.body == initial_balance\n392         ), \"Response body does not contain initial balance for no-money call of withdraw\"\n393 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 397,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "396         correct_login = \"someLogin\"\n397         correct_password = \"somePassword\"\n398         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 422,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "421         # assert\n422         assert (\n423             actual_balance == deposit_amount - withdraw_amount\n424         ), \"Incorrect balance after successful withdraw\"\n425 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 429,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "428         correct_login = \"someLogin\"\n429         correct_password = \"somePassword\"\n430         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 459,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "458         # assert (сохранён оригинальный assert-текст)\n459         assert ret_balance == (\n460             delta_deposit - delta_withdraw\n461         ), \"getBalance after correct withdraw not equal to expected one\"\n462 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 466,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "465         correct_login = \"someLogin\"\n466         correct_password = \"somePassword\"\n467         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 494,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "493         # assert\n494         assert (\n495             exc.response is not None\n496         ), 'Exception responce is null after exception(\"+OperationResponse.codeToErrorMessage(OperationResponse.NOT_LOGGED)+\") for withdraw'\n497         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 497,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "496         ), 'Exception responce is null after exception(\"+OperationResponse.codeToErrorMessage(OperationResponse.NOT_LOGGED)+\") for withdraw'\n497         assert (\n498             exc.response.code == OperationResponse.NOT_LOGGED\n499         ), 'Exception code is not relevant to server answer after exception(\"+OperationResponse.codeToErrorMessage(OperationResponse.NOT_LOGGED)+\") for withdraw'\n500 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 504,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "503         correct_login = \"someLogin\"\n504         correct_password = \"somePassword\"\n505         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 540,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "539         # assert\n540         assert (\n541             balance_after == start_balance\n542         ), \"After not logged withdraw balance was changed\"\n543 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 555,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "554         correct_login = \"someLogin\"\n555         correct_password = \"somePassword\"\n556         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 578,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "577         # assert\n578         assert (\n579             exc.response is not None\n580         ), f\"Exception response is null for withdraw after server code({OperationResponse.code_to_error_message(exception_code)})\"\n581         assert (\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 581,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "580         ), f\"Exception response is null for withdraw after server code({OperationResponse.code_to_error_message(exception_code)})\"\n581         assert (\n582             exc.response.code == exception_code\n583         ), f\"Exception code is not relevant to server answer for withdraw after server code({OperationResponse.code_to_error_message(exception_code)})\"\n584 \n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 596,
+      "rule": "B105",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "message": "Possible hardcoded password: 'somePassword'",
+      "code": "595         correct_login = \"someLogin\"\n596         correct_password = \"somePassword\"\n597         session_id = 1\n"
+    },
+    {
+      "file": "tests/ru/hse/client/TestServerlessClientIntegrationData.py",
+      "line": 628,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "627         # assert\n628         assert (\n629             balance_after_withdraw == start_balance\n630         ), \"After not logged withdraw the balance was changed\"\n"
+    },
+    {
+      "file": "tests/test_client_regressions.py",
+      "line": 25,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "24 \n25     assert account is not None\n26     assert account.get_active_session() == 0\n"
+    },
+    {
+      "file": "tests/test_client_regressions.py",
+      "line": 26,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "25     assert account is not None\n26     assert account.get_active_session() == 0\n27     assert manager.logout(account)\n"
+    },
+    {
+      "file": "tests/test_client_regressions.py",
+      "line": 27,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "26     assert account.get_active_session() == 0\n27     assert manager.logout(account)\n28     auth.logout.assert_called_once_with(\"user\", 0)\n"
+    },
+    {
+      "file": "tests/test_client_regressions.py",
+      "line": 38,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "37 \n38     assert manager.login(\"user\", \"secret\") is None\n39     assert manager.get_exceptions()[-1].response.code == (\n"
+    },
+    {
+      "file": "tests/test_client_regressions.py",
+      "line": 39,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "38     assert manager.login(\"user\", \"secret\") is None\n39     assert manager.get_exceptions()[-1].response.code == (\n40         OperationResponse.INCORRECT_RESPONSE\n41     )\n42     assert not manager.active_accounts\n"
+    },
+    {
+      "file": "tests/test_client_regressions.py",
+      "line": 42,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "41     )\n42     assert not manager.active_accounts\n43 \n"
+    },
+    {
+      "file": "tests/test_client_regressions.py",
+      "line": 54,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "53 \n54     assert result.code == OperationResponse.SUCCEED\n55     assert result.body == \"accepted\"\n"
+    },
+    {
+      "file": "tests/test_client_regressions.py",
+      "line": 55,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "54     assert result.code == OperationResponse.SUCCEED\n55     assert result.body == \"accepted\"\n56     post.assert_called_once_with(\n"
+    },
+    {
+      "file": "tests/test_client_regressions.py",
+      "line": 76,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "75         result = api.deposit(\"user\", 0, 5.0)\n76     assert result.code == expected_code\n77 \n"
+    },
+    {
+      "file": "tests/test_client_regressions.py",
+      "line": 89,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "88 \n89     assert client.get_account_manager().active_accounts[\"user\"] is account\n90 \n"
+    },
+    {
+      "file": "tests/test_client_regressions.py",
+      "line": 104,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "103 \n104     assert error.value.response.code == OperationResponse.ALREADY_INITIATED\n105 \n"
+    },
+    {
+      "file": "tests/test_client_regressions.py",
+      "line": 114,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "113 \n114     assert manager.login(\"user\", \"secret\") is None\n115     response = manager.get_exceptions()[-1].response\n"
+    },
+    {
+      "file": "tests/test_client_regressions.py",
+      "line": 116,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "115     response = manager.get_exceptions()[-1].response\n116     assert response.code == OperationResponse.INCORRECT_RESPONSE\n117     assert response.body is unexpected\n"
+    },
+    {
+      "file": "tests/test_client_regressions.py",
+      "line": 117,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "116     assert response.code == OperationResponse.INCORRECT_RESPONSE\n117     assert response.body is unexpected\n"
+    },
+    {
+      "file": "tests/test_response_regressions.py",
+      "line": 16,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "15     restored = OperationResponse.from_string(response.to_result_string())\n16     assert restored.code == response.code\n17     assert restored.body == value\n"
+    },
+    {
+      "file": "tests/test_response_regressions.py",
+      "line": 17,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "16     assert restored.code == response.code\n17     assert restored.body == value\n18     assert type(restored.body) is type(value)\n"
+    },
+    {
+      "file": "tests/test_response_regressions.py",
+      "line": 18,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "17     assert restored.body == value\n18     assert type(restored.body) is type(value)\n19 \n"
+    },
+    {
+      "file": "tests/test_response_regressions.py",
+      "line": 41,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "40     response = OperationResponse.from_string(\"0|2|\" + payload)\n41     assert response.code == OperationResponse.SUCCEED\n42     assert response.body == expected\n"
+    },
+    {
+      "file": "tests/test_response_regressions.py",
+      "line": 42,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "41     assert response.code == OperationResponse.SUCCEED\n42     assert response.body == expected\n43     assert type(response.body) is type(expected)\n"
+    },
+    {
+      "file": "tests/test_response_regressions.py",
+      "line": 43,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "42     assert response.body == expected\n43     assert type(response.body) is type(expected)\n44 \n"
+    },
+    {
+      "file": "tests/test_response_regressions.py",
+      "line": 62,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "61     response = OperationResponse.from_string(text)\n62     assert response.code == OperationResponse.UNDEFINED_ERROR\n63     assert response.body == text\n"
+    },
+    {
+      "file": "tests/test_response_regressions.py",
+      "line": 63,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "62     assert response.code == OperationResponse.UNDEFINED_ERROR\n63     assert response.body == text\n64 \n"
+    },
+    {
+      "file": "tests/test_response_regressions.py",
+      "line": 75,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "74     restored = OperationResponse.from_string(response.to_result_string())\n75     assert restored.code == 4\n76     assert isinstance(restored.body, OperationResponse)\n"
+    },
+    {
+      "file": "tests/test_response_regressions.py",
+      "line": 76,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "75     assert restored.code == 4\n76     assert isinstance(restored.body, OperationResponse)\n77     assert restored.body.code == 6\n"
+    },
+    {
+      "file": "tests/test_response_regressions.py",
+      "line": 77,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "76     assert isinstance(restored.body, OperationResponse)\n77     assert restored.body.code == 6\n78     assert restored.body.body == \"wrong|session\"\n"
+    },
+    {
+      "file": "tests/test_response_regressions.py",
+      "line": 78,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "77     assert restored.body.code == 6\n78     assert restored.body.body == \"wrong|session\"\n79     assert (\n"
+    },
+    {
+      "file": "tests/test_response_regressions.py",
+      "line": 79,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "78     assert restored.body.body == \"wrong|session\"\n79     assert (\n80         str(restored) == \"INCORRECT RESPONCE[INCORRECT SESSION NUMBER[wrong|session]]\"\n81     )\n82 \n"
+    },
+    {
+      "file": "tests/test_response_regressions.py",
+      "line": 91,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "90     response = account.get_balance()\n91     assert response.code == OperationResponse.SUCCEED\n92     assert response.body == 12.5\n"
+    },
+    {
+      "file": "tests/test_response_regressions.py",
+      "line": 92,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "91     assert response.code == OperationResponse.SUCCEED\n92     assert response.body == 12.5\n93     storage.get_balance.assert_called_once_with(\"user\", 0)\n"
+    },
+    {
+      "file": "tests/test_response_regressions.py",
+      "line": 105,
+      "rule": "B101",
+      "severity": "LOW",
+      "confidence": "HIGH",
+      "message": "Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.",
+      "code": "104     response = operation() if method == \"get_balance\" else operation(1.0)\n105     assert response.code == OperationResponse.INCORRECT_RESPONSE\n"
+    }
+  ],
+  "reviewed_test_hashes": {
+    "tests/ru/hse/client/TestServerClientSystem.py": "a99c0448bd33dedcdd88c0dce825bc55e4fc45ac199584b1ce742590b50f05af",
+    "tests/ru/hse/client/TestServerlessAccountManagerAuth.py": "600ca1faecb84a6f5ab2efdf90e30c5b5efdb5d98d25b6f02a0e763f5b5c8048",
+    "tests/ru/hse/client/TestServerlessAccountModuleData.py": "45592dd9f5e5899c1e6488c14a910f4e2b604acb6e89deebead5959c03ac2c94",
+    "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py": "9c343a93410398cfb78a5a27b0f5db561c64d9e62113e16d207ff7adfc72663a",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py": "59b6effb7f1b22cabf62cc69dfdc52dca8d0aaeef662d909df419cfcc0f208f7",
+    "tests/test_client_regressions.py": "f4098c708cad9837fc7ee002e20e36d0e48496db2d454ffe4f8736f11e364ced",
+    "tests/test_response_regressions.py": "66b201a3f5095279e85790a689a73a1cf103317c7532afd89b9c3f9be0c203bf"
+  }
+}
